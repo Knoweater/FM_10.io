@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Purple-600: hsl(246, 80%, 60%);
+
+    --Orange-300: hsl(15, 100%, 70%);
+    --Blue-300: hsl(195, 74%, 62%);
+    --Pink-400: hsl(348, 100%, 68%);
+    --Green-400: hsl(145, 58%, 55%);
+    --Purple-700: hsl(264, 64%, 52%);
+    --Yellow-300: hsl(43, 84%, 65%);
+
+    --Navy-950: hsl(226, 43%, 10%);
+    --Navy-900: hsl(235, 46%, 20%);
+    --Purple-500: hsl(235, 45%, 61%);
+    --Navy-200: hsl(236, 100%, 87%);
+}
+
+body {
+   display: block;
+   justify-items: center;
+   align-content: center;
+   min-height: 100vh; 
+   font-family: "Rubik", sans-serif;
+   background-color: var(--Navy-950);
+   user-select: none;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto auto auto;
+    gap: 3rem;
+}
+
+#uls {
+    margin-top: 0.4rem;
+    margin-left: 1.5rem;
+    display: grid;
+    gap: 0.8rem;
+    cursor: pointer;
+}
+
+li {
+    list-style: none;
+}
+
+.report-for {
+    position: relative;
+    width: 15rem;
+    height: 27rem;
+}
+
+.Jeremy {
+    position: relative;
+    height: 17rem;
+    background-color: var(--Purple-600);
+    padding-top: 1rem;
+    border-radius: 1rem;
+    z-index: 1;
+}
+
+.inner-Jer {
+    
+    margin: 1rem;
+    margin-left: 1.5rem;
+}
+
+.report {
+    margin-top: 1.5rem;
+    font-size: 0.88rem;
+    color: var(--Navy-200);
+}
+
+.name {
+    font-size: 2rem;
+    color: white;
+    font-weight: 200;
+}
+
+#times {
+    position: relative;
+    margin-top: -1rem;
+    padding-top: 2rem;
+    height: 10rem;
+    color: var(--Purple-500);
+    background-color: var(--Navy-900);
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    user-select: none;
+}
+
+#Daily:hover, #Weekly:hover, #Monthly:hover {
+    font-weight: 300;
+    color: white;
+    font-size: 1.1rem;
+}
+
+
+
+.image {
+    width: 4rem;
+}
+
+.six-cont {
+    display: grid;
+    grid-template-rows: auto auto;
+    grid-template-columns: auto auto auto;
+    column-gap: 3rem;
+    row-gap: 5rem;
+}
+
+.default-box {
+    position: relative;
+    height: 10rem;
+    width: 15rem;
+    border-radius: 1rem;
+}
+
+
+
+.first-row {
+    position: relative;
+    z-index: 1;
+    width: 15rem;
+    height: 10rem;
+    top: 2.2rem;
+    background-color: var(--Navy-900);
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: background-color 1s;
+}
+
+.second-row {
+    position: relative;
+    z-index: 1;
+    width: 15rem;
+    height: 10rem;
+    background-color: var(--Navy-900);
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: background-color 1s;
+}
+
+.inner-box {
+    position: relative;
+    bottom: 12.25rem;
+    height: 4rem;
+    width: 15rem;
+    border-radius: 1rem;
+    overflow: hidden;
+    background-color: var(--Orange-300);
+}
+
+.additional {
+    position: relative;
+    bottom: 10.1rem;
+}
+
+.inner-box > img {
+    position: relative;
+    top: -0.4rem;
+    left: 10rem;
+    width: 25%;
+}
+
+.first-row > img {
+    position: relative;
+    top: 1rem;
+    left: 12rem;
+}
+
+.second-row > img {
+    position: relative;
+    top: 1rem;
+    left: 12rem;
+}
+
+.first-row:hover {
+    background-color: var(--Purple-500);
+}
+
+.second-row:hover {
+    background-color: var(--Purple-500);
+}
+
+#blue-inner {
+background-color: var(--Blue-300);
+}
+
+#red-inner {
+background-color: var(--Pink-400);
+}
+
+#green-inner {
+background-color: var(--Green-400);
+}
+
+#purple-inner {
+background-color: var(--Purple-700);
+}
+
+#yellow-inner {
+background-color: var(--Yellow-300);
+}
+
+.data {
+    display: grid;
+    position: relative;
+    left: 2rem;
+    width: 10rem;
+    height: 1rem;
+    row-gap: 1.5rem;
+} 
+
+.name-field {
+    color: white;
+    font-size: 1rem;
+}
+
+.inner-data {
+    display: grid;
+    row-gap: 0.5rem;
+    color: var(--Navy-200);
+    font-weight: 300;
+    width: 10rem;
+}
+
+.current-time {
+    display: flex;
+    font-size: 2.5rem;
+    color: white;
+}
+
+.previous-time {
+    display: flex;
+    font-size: 0.9rem;
+    width: 110%;
+}
+
+
+
+@media screen and (max-width: 75rem) {
+
+    #uls {
+        display: flex;
+        column-gap: 4.8rem;
+    }
+
+    .container {
+        margin: 1rem;
+        margin-bottom: 1rem;
+        display: block;
+    }
+
+    .report-for {
+        width: 22rem;
+        height: 14rem;
+    }
+
+    .six-cont {
+        grid-template-columns: auto;
+        grid-template-rows: auto;
+        /* margin-top: 0.8rem; */
+        row-gap: 4rem;
+        width: 22rem;
+    }
+
+    .Jeremy {
+        height: 8rem;
+    }
+
+    #times {
+        width: 22rem;
+        height: 5rem;
+    }
+
+    .inner-Jer {
+        display: flex;
+        column-gap: 5rem;
+        align-content: center;
+    }
+
+    .name {
+        display: block;
+        
+        font-size: 1rem;
+    }
+
+    .Jeremy {
+        width: 22rem;
+    }
+
+    .first-row {
+        width: 22rem;
+    }
+
+    .second-row {
+        margin-top: 2.2rem;
+        width: 22rem;
+    }
+
+    .inner-box {
+        width: 22rem;
+    }
+
+    .inner-data {
+        display: flex;
+        position: relative;
+        column-gap: 6rem;
+        width: 20rem;
+        bottom: 1rem;
+    }
+
+    .previous-time {
+        display: flex;
+        align-self: center;
+    }
+}
